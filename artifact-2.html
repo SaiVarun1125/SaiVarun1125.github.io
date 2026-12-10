@@ -67,6 +67,11 @@
         <h1>Interview Prep Coach: Designing and Testing an AI Chatbot</h1>
         <p class="standfirst">An AI chatbot that runs mock data engineering interviews, designed with design thinking
           and tested in 12 scenarios.</p>
+        <p class="takeaway"><b>Key takeaway</b>Test before you trust: 5 of 12 tests passed on my first version, and after I rewrote the rules all 12 passed.</p>
+        <div class="btn-row">
+          <a class="btn btn-ink" href="https://mizou.com/login-thread?ID=fovJwdxk65WZXQuNfHG_F9dPOTrvHGc7Kf3AUnhUdxU-152505" target="_blank" rel="noopener">Try the chatbot live <span class="arr" aria-hidden="true">↗</span></a>
+          <span class="muted">Opens in Mizou. Enter any name to start.</span>
+        </div>
         <ul class="paper-meta" aria-label="Artifact details">
           <li><b>Venkata Sai Varun Mooraboina</b></li>
           <li>AIML-500, Indiana Wesleyan University</li>
@@ -160,6 +165,25 @@
               <figcaption class="figcap"><b>Fig. 2</b>Test results before and after I rewrote the chatbot's rules.
               </figcaption>
             </figure>
+          
+            <figure>
+              <img class="chart-img" src="assets/Interview_Coach_Test_Results.png" alt="Stacked bar chart of 12 test cases. Version 1: 5 pass, 5 partial pass, 1 fail, 1 needed a retest. Version 2: all 12 pass.">
+              <figcaption class="figcap"><b>Fig. 3</b>The 12 test cases by result type for each version of the chatbot, from the documentation
+                (Section 9).</figcaption>
+            </figure>
+            <div class="table-scroll">
+              <table class="data-table">
+                <caption class="figcap" style="text-align:left"><b>Fig. 4</b>Three tests that failed or partly passed on Version 1, and what changed in Version 2.</caption>
+                <thead>
+                  <tr><th scope="col">Test</th><th scope="col">Version 1 result</th><th scope="col">Version 2 result</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>T3 No hints</td><td>Scored 1 of 5, then showed the full model answer without encouraging an attempt.</td><td>Encouraged an attempt and offered a hint or skip, without showing the full answer.</td></tr>
+                  <tr><td>T4 Feedback format</td><td>The bot wrote the answer itself and listed a wrong gap about ties.</td><td>Scored the answer with an accurate gap and did not write the answer for the user.</td></tr>
+                  <tr><td>T11 Conclusion</td><td>Stated an average of 2 when the scores shown (1 and 4) average 2.5.</td><td>The summary had all four parts and the average matched the scores.</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
 

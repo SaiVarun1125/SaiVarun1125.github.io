@@ -67,6 +67,7 @@
         <h1>Machine Learning vs. Deep Learning: Choosing the Right Approach</h1>
         <p class="standfirst">A comparative report on when to use traditional machine learning and when to use deep
           learning, with a real-world case study of each.</p>
+        <p class="takeaway"><b>Key takeaway</b>Deep learning is not the default answer. Structured data, speed and explainability favor traditional machine learning; complex, unstructured data favors deep learning.</p>
         <ul class="paper-meta" aria-label="Artifact details">
           <li><b>Venkata Sai Varun Mooraboina</b></li>
           <li>AIML-500, Indiana Wesleyan University</li>
@@ -157,6 +158,23 @@
                   hand-built features are fragile, raw pixels are too high-dimensional, and several tasks must run at
                   once.</p>
               </div>
+            </div>
+          
+            <div class="table-scroll">
+              <table class="data-table">
+                <caption class="figcap" style="text-align:left"><b>Fig. 2</b>Summary comparison from the report.</caption>
+                <thead>
+                  <tr><th scope="col">Criteria</th><th scope="col">Traditional machine learning (spam filtering)</th><th scope="col">Deep learning (autonomous driving)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Data type</td><td>Structured text attributes, metadata and keyword counts</td><td>Unstructured data such as raw images, video and sensor streams</td></tr>
+                  <tr><td>Feature extraction</td><td>Manual; relies on human domain knowledge</td><td>Automatic; learned through the network layers</td></tr>
+                  <tr><td>Data requirements</td><td>Works well with smaller labeled datasets</td><td>Generally needs very large datasets</td></tr>
+                  <tr><td>Compute needs</td><td>Low; runs quickly on standard CPUs</td><td>High; usually needs GPU or TPU hardware</td></tr>
+                  <tr><td>Interpretability</td><td>High; feature weights and rule scores can be inspected</td><td>Low; internal weights are hard to explain</td></tr>
+                  <tr><td>Best use</td><td>Fast decisions on structured data with clear rules</td><td>Pattern recognition on complex, high-dimensional raw input</td></tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </section>

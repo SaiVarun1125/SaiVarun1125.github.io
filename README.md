@@ -21,5 +21,6 @@ Supporting files:
 - assets/AI_Training_Interaction.pdf: the 3.3 submission exported to PDF
 - assets/AI_Newsletter.pdf: the 6.3 newsletter exported to PDF
 - assets/AI_Newsletter_Chart.png: the chart shown on the Artifact 5 page
+- assets/Interview_Coach_Test_Results.png: the test results chart shown on the Artifact 2 page
 
 The site is plain HTML and CSS with no build step, published with GitHub Pages.
