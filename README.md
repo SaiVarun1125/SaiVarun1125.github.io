@@ -9,6 +9,7 @@ Pages:
 - artifact-2.html: Artifact 2, Interview Prep Coach chatbot
 - artifact-3.html: Artifact 3, Machine Learning vs. Deep Learning report
 - artifact-4.html: Artifact 4, AI Training Interaction
+- artifact-5.html: Artifact 5, AI Newsletter on commercial applications of AI
 
 Supporting files:
 
@@ -18,5 +19,7 @@ Supporting files:
 - assets/AI_Lab_Documentation.pdf: the AI Lab documentation exported to PDF
 - assets/ML_vs_DL_Report.pdf: the 2.3 report exported to PDF
 - assets/AI_Training_Interaction.pdf: the 3.3 submission exported to PDF
+- assets/AI_Newsletter.pdf: the 6.3 newsletter exported to PDF
+- assets/AI_Newsletter_Chart.png: the chart shown on the Artifact 5 page
 
 The site is plain HTML and CSS with no build step, published with GitHub Pages.
